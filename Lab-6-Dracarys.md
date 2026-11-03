@@ -1,4 +1,4 @@
-# Lab 6 - Dracarys (aka dragonfire)
+
 
 in this lab we are going to generate yara rules from our old lab samples with yarGen, hunt for them on DC01 with yara, and then use velociraptor to hunt for downloads, sysinternals usage, event logs, prefetch and running processes.
 
